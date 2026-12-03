@@ -214,6 +214,27 @@
     <!-- SHARING -->
     <section data-hands="share">
 <h2 class="sec" id="sharing">Sharing a project <span class="hastag">· do it on the right</span></h2>
+<div class="card"><h3>Access needed for each task</h3>
+<table>
+  <tr><th>Task</th><th>Part of today</th><th>What your partner needs</th></tr>
+  <tr><td>Read your project</td><td>Review of a partner’s website</td><td>The project online</td></tr>
+  <tr><td>Rerun your code</td><td>Replication</td><td>A copy of the project on their computer</td></tr>
+  <tr><td>Change your project and return the changes</td><td>Delegating a task</td><td>A copy on their computer, and a way to send the changes back</td></tr>
+</table>
+<ul>
+  <li>Reading online on GitHub:
+    <ul>
+      <li>Public repository: anyone can read it.</li>
+      <li>Private repository: your partner can read it after you invite them.</li>
+    </ul>
+  </li>
+  <li>When the agent opens a web address, it is not logged in to your GitHub account.
+    <ul>
+      <li>So it cannot open a private repository online, even after the invitation.</li>
+      <li>For the agent to read a private repository, your partner first downloads a copy.</li>
+    </ul>
+  </li>
+</ul></div>
 <div class="card"><h3>Ways to share a project</h3><ul>
   <li>Your partner needs your files on their computer.</li>
   <li>You need their changes back in your project.</li>
@@ -270,9 +291,10 @@
   <li>Each service keeps earlier versions of a file for a limited time. On a free Dropbox Basic account the limit is 30 days.</li>
   <li>If your project folder is also a Git repository, your partner’s edits show up in your diff. Read the diff before you commit.</li>
   <li class="src">Sharing a folder: <a href="https://help.dropbox.com/share/shared-folder-faq">Dropbox</a> · <a href="https://support.google.com/drive/answer/7166529">Google Drive</a> · <a href="https://support.microsoft.com/en-us/onedrive/share-files-and-folders-in-microsoft-onedrive">OneDrive</a></li>
-  <li class="src">Earlier versions: <a href="https://help.dropbox.com/delete-restore/version-history-overview">Dropbox</a> · <a href="https://support.google.com/drive/answer/2409045">Google Drive</a> · <a href="https://support.microsoft.com/en-us/onedrive/restore-a-previous-version-of-a-file-stored-in-onedrive">OneDrive</a> · <a href="https://help.dropbox.com/organize/conflicted-copy">Dropbox: What’s a conflicted copy?</a></li>
+  <li class="src">Earlier versions: <a href="https://help.dropbox.com/delete-restore/version-history-overview">Dropbox</a> · <a href="https://support.google.com/drive/answer/2409045">Google Drive</a> · <a href="https://support.microsoft.com/en-us/onedrive/restore-a-previous-version-of-a-file-stored-in-onedrive">OneDrive</a></li>
+  <li class="src">Conflicted copies: <a href="https://help.dropbox.com/organize/conflicted-copy">Dropbox</a></li>
 </ul></div>
-<div class="card"><h3>Collaboration on GitHub</h3><ul>
+<div class="card"><h3>Sharing on GitHub</h3><ul>
   <li>GitHub records every change in a commit. You can read each of your partner’s changes before it enters your project.</li>
   <li>First, your partner needs permission to work in your repository.
     <ul>
@@ -280,22 +302,16 @@
       <li>A person you invite is called a <strong>collaborator</strong>. A collaborator can push to your repository.</li>
     </ul>
   </li>
+  <li>What your partner can do depends on whether your repository is private or public.
+    <ul>
+      <li>Private: your partner cannot see the repository until you invite them.</li>
+      <li>Public: anyone can read the repository and download it.</li>
+      <li>Private or public: only collaborators can push.</li>
+    </ul>
+  </li>
+  <li>Invite your partner as a collaborator in both cases.</li>
   <li>Next, your partner needs your files on their computer. Downloading a copy of a repository, with its full commit history, is called <strong>cloning</strong>.</li>
-  <li>Your partner keeps their edits apart from your version until you have checked them. They work on a separate line of commits in the same repository, called a <strong>branch</strong>.
-    <ul>
-      <li>Every repository starts with one branch, usually called <code>main</code>.</li>
-      <li>Commits on another branch leave <code>main</code> unchanged.</li>
-    </ul>
-  </li>
-  <li>When the work is done, your partner asks you to add their commits to <code>main</code>. This request is called a <strong>pull request</strong>.
-    <ul>
-      <li>GitHub shows you the diff.</li>
-      <li>You can comment on specific lines, request changes, or approve.</li>
-    </ul>
-  </li>
-  <li>If you accept the changes, GitHub adds the branch’s commits to <code>main</code>. This is called <strong>merging</strong>.</li>
-  <li>Reading another person’s change before you accept it is called <strong>code review</strong>.</li>
-  <li class="src"><a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository">Inviting collaborators</a> · <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository">Cloning a repository</a> · <a href="https://docs.github.com/en/get-started/using-github/github-flow">GitHub flow</a> · <a href="https://docs.github.com/en/pull-requests/get-started/about-pull-requests">About pull requests</a> · <a href="https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request">Reviewing a pull request</a></li>
+  <li class="src"><a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository">Inviting collaborators</a> · <a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository">Cloning a repository</a></li>
 </ul></div>
 <div class="card"><h3>Instructions for a collaborator’s agent</h3><ul>
   <li>When your partner opens your project, their agent knows nothing about it.</li>
@@ -455,6 +471,61 @@
     <!-- TASK -->
     <section data-hands="task">
 <h2 class="sec" id="task">Delegating a task <span class="hastag">· do it on the right</span></h2>
+<div class="card"><h3>Returning changes on GitHub</h3><ul>
+  <li>Once your partner changes your files, the changes have to come back to you.</li>
+  <li>Your partner keeps their edits apart from your version until you have checked them. They work on a separate line of commits in the same repository, called a <strong>branch</strong>.
+    <ul>
+      <li>Every repository starts with one branch, usually called <code>main</code>.</li>
+      <li>Commits on another branch leave <code>main</code> unchanged.</li>
+    </ul>
+  </li>
+  <li>When the work is done, your partner asks you to add their commits to <code>main</code>. This request is called a <strong>pull request</strong>.
+    <ul>
+      <li>GitHub shows you the diff.</li>
+      <li>You can comment on specific lines, request changes, or approve.</li>
+    </ul>
+  </li>
+  <li>If you accept the changes, GitHub adds the branch’s commits to <code>main</code>. This is called <strong>merging</strong>.</li>
+  <li>Reading another person’s change before you accept it is called <strong>code review</strong>.</li>
+  <li>On a public repository, a person who is not a collaborator can still propose a change.
+    <ul>
+      <li>They copy the repository to their own GitHub account. This copy is called a <strong>fork</strong>.</li>
+      <li>They push to their fork and open a pull request from it.</li>
+      <li>Open-source projects work this way. In this course, invite your partner instead.</li>
+    </ul>
+  </li>
+  <li class="src"><a href="https://docs.github.com/en/get-started/using-github/github-flow">GitHub flow</a> · <a href="https://docs.github.com/en/pull-requests/get-started/about-pull-requests">About pull requests</a> · <a href="https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request">Reviewing a pull request</a> · <a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo">Fork a repository</a></li>
+</ul></div>
+<div class="card demo">
+  <span class="tag">Live demo</span>
+  <h3>Working with a partner on GitHub</h3>
+  <ul>
+    <li>A student volunteer is the owner. Their repository is public.</li>
+    <li>The instructor is the partner.</li>
+    <li>The partner:
+      <ul>
+        <li>clones the repository, with no invitation,</li>
+        <li>creates a branch,</li>
+        <li>edits one sentence in the README,</li>
+        <li>commits on the branch,</li>
+        <li>tries to push the branch. GitHub refuses, because the partner is not a collaborator yet.</li>
+      </ul>
+    </li>
+    <li>The owner invites the partner under Settings → Collaborators. The partner accepts the invitation.</li>
+    <li>The partner pushes the branch again. This time it works.</li>
+    <li>The partner opens a pull request.</li>
+    <li>The owner:
+      <ul>
+        <li>opens the pull request,</li>
+        <li>reads the diff,</li>
+        <li>clicks Merge pull request.</li>
+      </ul>
+    </li>
+    <li>The change is now on the owner’s <code>main</code>.</li>
+    <li>The partner pulls <code>main</code> to get the merged version.</li>
+    <li>With a private repository, the invitation comes first. Without it, the partner cannot clone.</li>
+  </ul>
+</div>
 <div class="card"><h3>Working from written instructions</h3><ul>
   <li>Today your partner does one task in your project. You do one task in theirs.</li>
   <li>In each project, the <strong>owner</strong> is the student whose project it is. The <strong>helper</strong> is the partner who does the task.</li>
@@ -554,12 +625,21 @@
       </ul></div>
     </div>
     <div class="hands" data-for="review">
-      <div class="exi"><span class="step">Step 1</span><h4>Exchange links</h4><p>Give your partner two links: your website and your repository.</p></div>
+      <div class="exi"><span class="step">Step 1</span><h4>Exchange links</h4><p>Give your partner two links: your website and your repository.</p><ul>
+        <li>Public repository: your partner can read it right away.</li>
+        <li>Private repository: invite your partner as a collaborator first.</li>
+      </ul></div>
       <div class="exi"><span class="step">Step 2</span><h4>Read the website</h4><p>Read it as a stranger would. Note the policy question, the data source, the figure, the alternatives, and the criteria.</p></div>
       <div class="exi"><span class="step">Step 3</span><h4>Ask the agent to compare the website and the repository</h4>
         <div class="code">Read my classmate's project website at SITE_URL and their GitHub repository at REPO_URL. In the repository, read the README, the data files, the scripts, and the instructions file (AGENTS.md or CLAUDE.md). Do not run any code. List every place where the website and the repository disagree. Check three things: whether the data source named on the website is recorded in the repository, whether each figure on the website is made by a script in the repository, and whether the README and the website state the same policy question. For each mismatch, name the web page and the file.<span class="copy">copy</span></div>
         <ul>
           <li>Replace SITE_URL and REPO_URL with your partner’s links.</li>
+          <li>Private repository: the agent cannot open REPO_URL.
+            <ul>
+              <li>Clone the repository into a new folder.</li>
+              <li>Replace REPO_URL with that folder.</li>
+            </ul>
+          </li>
           <li>Open each file the agent names. Check every claim against the file before you use it.</li>
           <li>If the agent cannot open an address, check that part yourself in the browser.</li>
         </ul></div>
@@ -573,7 +653,13 @@
       <div class="exi"><span class="step">Step 1</span><h4>Open your partner’s project</h4><ul>
         <li>A copy: unzip it into a new folder.</li>
         <li>A shared cloud folder: open the shared folder.</li>
-        <li>GitHub: clone the repository into a new folder. In the terminal, run <code>git clone</code>. In the app, open the new folder as the project and ask the agent to clone the repository into it.</li>
+        <li>GitHub: clone the repository into a new folder.
+          <ul>
+            <li>A private repository needs your partner’s invitation first.</li>
+            <li>In the terminal, run <code>git clone</code>.</li>
+            <li>In the app, open the new folder as the project. Ask the agent to clone the repository into it.</li>
+          </ul>
+        </li>
       </ul></div>
       <div class="exi"><span class="step">Step 2</span><h4>Summarize the project</h4>
         <div class="code">Read this project. Describe the policy question, the expected outputs, and the steps needed to reproduce the results. Identify the scripts and sources supporting the main finding. Do not change any files.<span class="copy">copy</span></div>
@@ -614,7 +700,11 @@
       </ul></div>
       <div class="exi"><span class="step">Step 5 · owner</span><h4>Review your partner’s changes</h4>
         <div class="code">My partner changed this project for the task in TASK.md. Show me the diff, file by file. For each change, check whether it follows the task description and the instructions file. Do not commit anything.<span class="copy">copy</span></div>
-        <p>On GitHub, <a href="https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request">review the pull request</a> on its page. Decide whether to accept the change.</p></div>
+        <p>On GitHub, <a href="https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request">review the pull request</a> on its page. Decide whether to accept the change.</p>
+        <ul>
+          <li>To accept it, click Merge pull request.</li>
+          <li>To reject it, click Close pull request.</li>
+        </ul></div>
       <div class="exi"><span class="step">Step 6 · owner</span><h4>Fill the gaps in your files</h4>
         <div class="code">My partner got stuck or guessed at these points: [paste the list]. For each point, propose an addition to the instructions file or the README that would have answered it. Show me the proposed text before you edit.<span class="copy">copy</span></div>
         <p>Accept the additions you agree with. Commit and push.</p></div>
